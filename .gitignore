@@ -1,0 +1,27 @@
+# Operating System / IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python Environments and Caches
+__pycache__/
+*.pyc
+venv/
+.venv/
+/backend/venv/
+/ml-service/new_env/ # <--- Specifically ignoring your 'new_env' folder!
+/ml-service/venv/ 
+
+# Node.js / Frontend (assuming your frontend needs this)
+/frontend/node_modules
+
+# Large Data and ML Artifacts
+# Ignore the large weights file and all data/output folders
+*.h5
+*.pkl
+*.pt
+*.csv
+/ml-service/outputs/
+/ml-service/data/
+/ml-service/models/
